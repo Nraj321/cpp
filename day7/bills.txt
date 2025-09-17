@@ -1,0 +1,4 @@
+BillID:1, Customer:nikita
+Mouse x4 = Rs.2000.000000
+Keyboard x5 = Rs.7500.000000
+
